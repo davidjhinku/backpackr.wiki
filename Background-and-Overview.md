@@ -1,3 +1,3 @@
-# Background
+[dream-vacation] is an app to help organize the perfect post pandemic vacation with your friends. Users can select from a list of top rated LGBTQ+ friendly destination and add their friends to a private trip page to plan together.
 
-# Overview
+With tabs for Accommodations, Food, and Attractions (more tabs?), we'll help you stay organized as users submit ideas for friends to comment on. When you've reached a decision on a suggestion, add it to your final itinerary page which will keep a running list of your vacation from beginning to end.
