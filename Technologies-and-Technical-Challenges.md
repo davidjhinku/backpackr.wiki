@@ -1,3 +1,8 @@
-# Technologies
+### MERN Stack
+**Backend**
+* MongoDB
+* Express
 
-# Technical Challenges
+**Frontend**
+* Node.js
+* React
