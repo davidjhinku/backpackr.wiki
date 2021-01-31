@@ -26,8 +26,10 @@
 
 ### **5. Map Component**
 //Audrey and Jose
-* On each tab there will be a map for pins of where itinerary items are (maybe just a map on final page?)
-* Map on final itinerary page
+* Will be dynamic so other pages can use a map
+* On each category/tab there will be a map for pins of where itinerary items are (maybe just a map on final page?)
+* Map on final itinerary page with all of the pins 
+  * Pins may be color-coordinated depending on category
 
 ### **6. Itinerary Items**
 //David Audrey
