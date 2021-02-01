@@ -1,8 +1,8 @@
 # Group Members
-* **Frontend** Audrey
-* **Backend** David 
-* **Frontend** Henry
-* **Backend** Jose
+* **Frontend:** Audrey
+* **Frontend:** Henry
+* **Backend:** David 
+* **Backend:** Jose
 
 # Work Breakdown
 ### Jan 30-31
@@ -15,8 +15,8 @@
 * Database - Jose 
 * Schema - Audrey
 * Tables - Audrey
-* Routes - David/Henry
-* Heroku - 
+* Routes - Jose
+* Heroku - David
 
 ### Day 2 - Feb 2
 * Splash/Connect to Backend - Henry
@@ -28,7 +28,7 @@
 * User List - David
 * Trip Itinerary Items - Audrey
 * Comments - Jose
-*  - Henry
+* Flex Wrap Day 2 - Henry
 
 ### Day 4 - Feb 4
 * CSS Splash and User Dashboard - Henry
@@ -36,6 +36,6 @@
 * CSS Forms - David
 
 ### Day 5 - Feb 5
-* Heroku - 
-* Final styling - 
+* Heroku - David
+* Final styling - Audrey/Jose
 * README - Henry
