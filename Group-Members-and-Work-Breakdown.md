@@ -2,7 +2,7 @@
 * **Frontend: Dom-Frontend** Audrey
 * **Backend: Power-Backend** Jose
 * **Flex: Vers-Frontend** Henry
-* **Flex: Co-Teamlead** David 
+* **Flex: Teamlead** David 
 
 
 # Work Breakdown
