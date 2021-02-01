@@ -1,8 +1,8 @@
 # Group Members
-* **Frontend: Dom-Frontend** Audrey
-* **Backend: Power-Backend** Jose
-* **Flex: Vers-Frontend** Henry
-* **Flex: Teamlead** David 
+* **Frontend:** Audrey
+* **Backend:** Jose
+* **Flex:** Henry
+* **Flex Teamlead:** David 
 
 
 # Work Breakdown
