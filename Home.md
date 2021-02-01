@@ -1,8 +1,8 @@
-Welcome to the [name-to-be-decided] wiki!
+Welcome to the Backpackr wiki!
 
-# [name-to-be-decided] Design Docs
+# Backpackr Design Docs
 
-[name-to-be-decided] Live (to be linked)
+Backpackr Live (to be linked)
 
 * [Background and Overview](https://github.com/davidjhinku/dream-vacation/wiki/Background-and-Overview)
 * [Functionality and MVP](https://github.com/davidjhinku/dream-vacation/wiki/Functionality-and-MVP)
