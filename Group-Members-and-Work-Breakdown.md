@@ -1,8 +1,8 @@
 # Group Members
-* Audrey
-* David 
-* Henry
-* Jose
+* **Frontend** Audrey
+* **Backend** David 
+* **Frontend** Henry
+* **Backend** Jose
 
 # Work Breakdown
 ### Jan 30-31
@@ -11,33 +11,31 @@
 * Components and layout mockup
 
 ### Day 1 - Feb 1
-* User Auth
-* Database
-* Schema
-* Tables
-* Routes
-* Heroku
+* User Auth - David/Henry
+* Database - Jose 
+* Schema - Audrey
+* Tables - Audrey
+* Routes - David/Henry
+* Heroku - 
 
 ### Day 2 - Feb 2
-* User Auth
-* Splash
-* Trip Creation
-* Trip Index Page
-  * Users Sidebar
-  * Tabs Footer
+* Splash/Connect to Backend - Henry
+* Main User Dashboard - Audrey
+* Create Trip Form - David
+* Trip Dashboard - Jose
 
 ### Day 3 - Feb 3
-* User Comments
-* Trip Itinerary Items
-* Maps
-* Splash/Trip Index CSS
+* User List - David
+* Trip Itinerary Items - Audrey
+* Comments - Jose
+*  - Henry
 
 ### Day 4 - Feb 4
-* Trip Itinerary Items - Add to Final Itinerary
-* Final Itinerary Page
-* CSS tabs
+* CSS Splash and User Dashboard - Henry
+* CSS Trip Dashboard - Audrey/Jose
+* CSS Forms - David
 
 ### Day 5 - Feb 5
-* Heroku
-* Final styling
-* README
+* Heroku - 
+* Final styling - 
+* README - Henry
