@@ -16,29 +16,37 @@
   * Location
   * Calendar dates
   * Photo upload?
+* All created trips will show up on a user’s trip index page: “My Trips.”
+
+### **4. Private Trip Dashboard**
 * Creating a trip leads to trip dashboard page where users can be invited
-*  All created trips will show up on a user’s trip index page: “My Trips.”
+* Users can only access trip dashboards with the token
 
-
-### **4. Creating Comments**
+### **5. Creating Comments**
 //Jose Henry
-* Users can comment on ideas, discuss plans on each tab
-
-### **5. Map Component**
-//Audrey and Jose
-* Will be dynamic so other pages can use a map
-* On each category/tab there will be a map for pins of where itinerary items are (maybe just a map on final page?)
-* Map on final itinerary page with all of the pins 
-  * Pins may be color-coordinated depending on category
+* Users can comment on ideas, discuss plans
 
 ### **6. Itinerary Items**
 //David Audrey
-* Users can add items they want to do on individual tabs
-  * Items displayed as a card with name of activity, optional link, and ability to thumb up, down or add to final itinerary
-* Adding to final itinerary triggers form submission
-  * Date must be selected to add to final itinerary
+* Users can add items they want to do
+  * Items displayed as a card with name of activity, optional link, and ability to thumb up, down which updates a counter on the item
 
 ### **7. Readme**
 
 ### **Bonus 1. Search to join a trip**
 * Users will be able to find an existing trip to join
+
+### **Bonus 2. Map Component**
+* Will be dynamic so other pages can use a map
+* On each category/tab there will be a map for pins of where itinerary items are (maybe just a map on final page?)
+* Map on final itinerary page with all of the pins 
+  * Pins may be color-coordinated depending on category
+
+### **Bonus 3. Tabs**
+* Trip dashbords will be organized into tabs for dining, accommodations, etc which each hold different trip items and comments
+
+### **Bonus 4. Final Trip Itinerary**
+* Users will have the ability to add items to a final itinerary page
+* Page will organize items by date
+* Map to display locations of activities
+* Links to local LGBTQ+ resources
