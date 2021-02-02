@@ -14,7 +14,7 @@
 
 - Update trip:
 
-`PUT >> "/api/trips/:id"`
+`PATCH >> "/api/trips/:id"`
 
 - Delete a specific trip:
 
