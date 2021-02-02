@@ -30,5 +30,6 @@
 
 - Add / Delete users from trips
 
-`POST >> "/api/trips/:trip_id/user"` Include the `email`
+`POST >> "/api/trips/:trip_id/user"` Include the `email` in the request body.
+
 `DELETE >> "/api/trips/:trip_id/user/:user_id"`
