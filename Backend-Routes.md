@@ -23,10 +23,10 @@
 - Add / Delete comments, and itineraryItems
 
 `POST >> "/api/trips/:trip_id/comment"`
-`DELETE >> "/api/comments/:id"`
+`DELETE >> "/api/trips/comments/:id"`
 
 `POST >> "/api/trips/:trip_id/itineraryItem"`
-`DELETE >> "/api/itineraryItems/:id"`
+`DELETE >> "/api/trips/itineraryItems/:id"`
 
 - Add / Delete users from trips
 
